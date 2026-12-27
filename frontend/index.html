@@ -1,1 +1,56 @@
-LUMORA frontend
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LUMORA – A Festival of Wishes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Lantern festival town"></canvas>
+  <header id="hud" hidden>
+    <span id="progress"></span><span id="score"></span>
+    <button id="mute">Sound on</button>
+  </header>
+  <p id="toast" aria-live="polite" hidden></p>
+
+  <section id="start" class="panel">
+    <h1>LUMORA</h1>
+    <h2>A Festival of Wishes 元宵节</h2>
+    <p>Visit six townsfolk, weave light into their lanterns and send their wishes skyward.</p>
+    <p>Move with arrows or A/D. Press E or Space to talk.</p>
+    <button id="play">Light the festival</button>
+  </section>
+
+  <section id="puzzle" class="panel" hidden>
+    <h2 id="wisher"></h2>
+    <p id="wish"></p>
+    <p>Light all nine silk panels. Each tap flips a panel and its neighbours.</p>
+    <div id="grid"></div>
+    <p id="moves"></p>
+    <button id="reset">Restart this lantern</button>
+  </section>
+
+  <section id="end" class="panel" hidden>
+    <h2>Every wish is aloft</h2>
+    <p id="result"></p>
+    <div id="save">
+      <input id="name" maxlength="16" placeholder="Keeper name" aria-label="Keeper name">
+      <button id="submit">Save score</button>
+    </div>
+    <p id="status" aria-live="polite"></p>
+    <ol id="board"></ol>
+    <button id="replay">Play again</button>
+  </section>
+
+  <nav id="touch" hidden>
+    <button id="left" aria-label="Walk left">◀</button>
+    <button id="right" aria-label="Walk right">▶</button>
+    <button id="talk">Talk</button>
+  </nav>
+  <script src="config.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
+
