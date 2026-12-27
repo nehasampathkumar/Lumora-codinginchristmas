@@ -3,7 +3,7 @@
 ## Overview
 A 2D browser game inspired by the Chinese Lantern Festival (元宵节).
 
-**Play:** https://YOUR-SITE.netlify.app
+**Play:** https://lumora-codinginchristmas.onrender.com
 
 ## Concept
 You are a lantern keeper. Hear six wishes, weave each lantern's light and release it. The town brightens with every wish and ends in a sky full of lanterns.
